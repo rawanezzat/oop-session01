@@ -102,6 +102,8 @@
                 }
 
                 Console.WriteLine("Thank you for using the delivery system.");
+                        // question 6(h i solved in the top in program.cs  with q 1)
+
             
             #endregion
 
